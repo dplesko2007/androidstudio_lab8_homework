@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Movie_Catalog</string>
+
+    <string name="name_movie1">Avengers</string>
+    <string name="name_movie2">Alita: Battle angel</string>
+    <string name="name_movie3">Ready player one</string>
+    <string name="name_movie4">Hunger games</string>
+    <string name="name_movie5">Divergent</string>
+    <string name="name_movie6">Maze runner</string>
+    <string name="name_movie7">Scary movie</string>
+    <string name="name_movie8">It</string>
+    <string name="name_movie9">Wicked</string>
+    <string name="name_movie10">Harry Potter</string>
+
+    <string name="movie_description1">Шесть могучих героев собираются в великую команду для сражения против зла, что грозится уничтожить Нью-Йорк</string>
+    <string name="movie_description2">Ученый находит голову киборга на свалке и после починки дает ей имя своеё покойной дочери, однако вскоре оказывается, что девочка-кборг родом из древней инопланетной расы</string>
+    <string name="movie_description3">Антиутопия, главной идеей которого является стремление людей скрыться в виртуальном мире.</string>
+    <string name="movie_description4">Два подростка оказываются втянутыми в смертельные игры против пар подростков из других бедных районов на потеху диктаторской столице</string>
+    <string name="movie_description5">В пост-апокалиптическом мире последние люди выбирают касту по исполнении 16-ти лет, однако главная героиня чудесным образом подходит в любую из них, что подвергает ее жизнь огромной опасности.</string>
+    <string name="movie_description6">Раз в месяц в огромный лабиринт прибывает по одному подростку, из которого им предстоит найти выход и найти ужасающую правду о наружном мире</string>
+    <string name="movie_description7">Комедия, наполненная черным юмором, являющаяся сатирой на все самые известные фильмы ужасов.</string>
+    <string name="movie_description8">Исчезновение маленького мальчика в небольшом городе побуждает главных героев начать поиски и столкнуться с древним монстром</string>
+    <string name="movie_description9">Волшебный мюзикл, что раскрывает правду о Эльфабе, злой ведьме запада, Глинде, доброй ведьме востока, а также о их школьных годах</string>
+    <string name="movie_description10">Волшебная история о мальчике, который выжил и попал в школу магии и волшебства - Хогвартс</string>
+</resources>
